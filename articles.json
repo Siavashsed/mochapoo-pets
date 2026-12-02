@@ -719,5 +719,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Poodle Mix Separation Anxiety Starts Before You Leave the House",
+    "slug": "poodle-mix-separation-anxiety-explained",
+    "meta_description": "Understanding separation anxiety in Poodle mix breeds: why doodles panic when alone, how to spot it early, and a vet's step-by-step plan that works.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/31024733/pexels-photo-31024733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "avsab.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Bird Flu Hit the Raw Pet Food Aisle in 2024",
+    "slug": "bird-flu-raw-pet-food-2024",
+    "meta_description": "In 2024, H5N1 bird flu turned up in raw pet food and house cats. Here's what happened, how the industry reacted, and what to do with your pet's bowl.",
+    "date": "January 29, 2024",
+    "date_iso": "2024-01-29",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/40226213/pexels-photo-40226213.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aphis.usda.gov",
+      "fda.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
