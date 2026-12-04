@@ -775,5 +775,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "I Timed Three Dog Chews, and the Fastest One Lost",
+    "slug": "top-3-dog-chews-destruction-speed",
+    "meta_description": "I timed three popular dog chews against a 62-pound lab mix. Here's the top 3 dog chews by destruction speed, and why the fastest isn't the winner.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/11740792/pexels-photo-11740792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "avdc.org",
+      "vohc.org",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
