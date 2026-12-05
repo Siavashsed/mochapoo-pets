@@ -793,5 +793,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "My Fussy Cat Rejected 11 Toys. These 3 Survived",
+    "slug": "top-3-cat-toys-fussy-cat",
+    "meta_description": "The top 3 cat toys this week, tested by a fussy cat who judges everything. A vet explains what held her attention and why most toys fail.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Jamie Park",
+    "image": "https://images.pexels.com/photos/40596407/pexels-photo-40596407.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "catvets.com",
+      "vet.cornell.edu"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
