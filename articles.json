@@ -846,5 +846,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Dog Isn't Big Boned: Check Their Body Condition Score Today",
+    "slug": "dog-body-condition-score-at-home",
+    "meta_description": "A vet explains body condition scoring at home: the rib check, waist and tuck test, and what each number on the 9-point scale means for your dog.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Tom Hensley",
+    "image": "https://images.pexels.com/photos/7210312/pexels-photo-7210312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "petobesityprevention.org",
+      "wsava.org",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
