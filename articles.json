@@ -864,5 +864,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $15 Scale Beats Every Gadget in This Week's Top 7",
+    "slug": "weeks-top-7-dog-products-december",
+    "meta_description": "My ranked top 7 dog products for December 2026, from smart feeders to GPS collars, and why a $15 kitchen scale wins. Who each one suits best.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/12735866/pexels-photo-12735866.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "petobesityprevention.org",
+      "wsava.org",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2022 Pet Food Shortage Exposed How Badly We Switch Diets",
+    "slug": "2022-pet-food-shortage-diet-switching",
+    "meta_description": "Pet food shortages and price hikes in 2022 forced millions of owners to switch diets overnight. Here's what a vet saw and how to switch safely.",
+    "date": "July 07, 2022",
+    "date_iso": "2022-07-07",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/7114120/pexels-photo-7114120.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "americanpetproducts.org",
+      "bls.gov",
+      "wsava.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
