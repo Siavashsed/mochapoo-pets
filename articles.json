@@ -902,5 +902,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Grapes and Xylitol Are the Human Foods I Fear Most for Dogs",
+    "slug": "human-foods-dogs-can-eat",
+    "meta_description": "A vet's plain-spoken list of human foods dogs can and can't eat, from safe snacks to the toxic few that send dogs to the ER.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Jamie Park",
+    "image": "https://images.pexels.com/photos/5584471/pexels-photo-5584471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "merckvetmanual.com",
+      "aspca.org",
+      "petpoisonhelpline.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
