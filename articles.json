@@ -921,5 +921,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Itchy Dog Probably Isn't Allergic to Chicken. Here's What to Test First",
+    "slug": "dog-food-allergies-vs-intolerances",
+    "meta_description": "Dog food allergies vs intolerances: how to tell them apart, run a proper 8 to 12 week elimination diet, and skip the fixes that waste your money.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/14824995/pexels-photo-14824995.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bmcvetres.biomedcentral.com",
+      "wsava.org"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
