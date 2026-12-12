@@ -938,5 +938,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Dog Supplements Are Expensive Urine. A Few Aren't.",
+    "slug": "dog-supplements-evidence-vs-hype",
+    "meta_description": "Which supplements for dogs have real evidence? A vet sorts fish oil and joint support from the pricey fluff that just ends up in the yard.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/14631436/pexels-photo-14631436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "avmajournals.avma.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "fda.gov",
+      "nasc.cc"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
