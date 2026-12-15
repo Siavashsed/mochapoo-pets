@@ -957,5 +957,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Senior Dog's Food Needs a Rethink After Age 7",
+    "slug": "senior-dog-nutrition-after-age-7",
+    "meta_description": "Senior dog nutrition changes after age 7: fewer calories, often more protein, and a closer look at weight. Here's what I'd feed and why.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Rachel Green",
+    "image": "https://images.pexels.com/photos/36948039/pexels-photo-36948039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "wsava.org",
+      "avmajournals.avma.org"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
