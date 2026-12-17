@@ -993,5 +993,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Dog Flea Treatment That Can Hurt Your Cat",
+    "slug": "choose-flea-tick-prevention-dog-cat",
+    "meta_description": "Choosing flea and tick prevention for your dog or cat comes down to species, weight, region and health. Here's how a vet sorts the options.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/5255217/pexels-photo-5255217.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "capcvet.org",
+      "aspca.org",
+      "fda.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "A Frozen Cat Food Recall Rewrote Raw Feeding in December 2024",
+    "slug": "2024-raw-pet-food-bird-flu-recall",
+    "meta_description": "In December 2024 a raw cat food recall tied to bird flu changed how vets talk about raw diets. Here's what happened and what dog owners should do.",
+    "date": "September 22, 2024",
+    "date_iso": "2024-09-22",
+    "author": "Dr. Emily Ross",
+    "image": "https://images.pexels.com/photos/34746657/pexels-photo-34746657.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "oregon.gov",
+      "cdc.gov",
+      "avma.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
