@@ -1051,5 +1051,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Raw, Fresh or Kibble? My Vote Goes to the Cooked Bowl",
+    "slug": "raw-fresh-or-kibble-dogs",
+    "meta_description": "Raw, fresh or kibble? What the evidence says about safety, balance and cost, and why a measured, cooked diet wins for most dogs.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Jamie Park",
+    "image": "https://images.pexels.com/photos/7086030/pexels-photo-7086030.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "fda.gov",
+      "avma.org",
+      "aafco.org",
+      "wsava.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
