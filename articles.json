@@ -1071,5 +1071,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $25 Chew, a $100 Harness and One Splurge Worth It",
+    "slug": "top-3-pet-products-this-week",
+    "meta_description": "Top 3 pet products this week: a budget dental chew, a crash-tested harness and a microchip feeder, with the evidence and the trade-offs.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Mochapoo Pets Editorial Team",
+    "image": "https://images.pexels.com/photos/14242692/pexels-photo-14242692.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "vohc.org",
+      "avma.org",
+      "centerforpetsafety.org",
+      "petobesityprevention.org",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA Names 16 Dog Food Brands, and Grain-Free Owners Panic",
+    "slug": "fda-grain-free-dcm-report-2019",
+    "meta_description": "The FDA's June 2019 DCM report named 16 dog food brands. Here's what it shows, what it doesn't, and what to do about your dog's bowl.",
+    "date": "December 04, 2019",
+    "date_iso": "2019-12-04",
+    "author": "Tom Hensley",
+    "image": "https://images.pexels.com/photos/8473518/pexels-photo-8473518.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "journals.plos.org",
+      "avmajournals.avma.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
