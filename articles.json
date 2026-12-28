@@ -1155,5 +1155,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Mochapoo Needs a Comb Every Day, Not Just a Groomer",
+    "slug": "mochapoo-grooming-schedule-daily-comb",
+    "meta_description": "A Mochapoo grooming schedule that works: daily combing, a pro trim every 4 to 6 weeks, plus the nail, ear and teeth jobs owners skip.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Jamie Park",
+    "image": "https://images.pexels.com/photos/11944332/pexels-photo-11944332.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "vet.cornell.edu",
+      "aaha.org",
+      "mdpi.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
