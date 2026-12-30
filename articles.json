@@ -1192,5 +1192,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Mochapoo Needs About 45 Minutes, Not a Marathon",
+    "slug": "how-much-exercise-does-mochapoo-need",
+    "meta_description": "How much exercise does a Mochapoo need? Most healthy adults do well on 30 to 60 minutes a day, split up, with sniffing and brain games.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Maya Torres",
+    "image": "https://images.pexels.com/photos/39609424/pexels-photo-39609424.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "petobesityprevention.org",
+      "onlinelibrary.wiley.com",
+      "doi.org",
+      "nature.com"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
