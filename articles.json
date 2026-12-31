@@ -1211,5 +1211,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Mochapoo Heard That Yelling, and Training Just Got Harder",
+    "slug": "training-a-mochapoo-what-backfires",
+    "meta_description": "Mochapoo training works best with rewards, short sessions and calm timing. Here's what backfires, from barking to potty accidents.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Tom Hensley",
+    "image": "https://images.pexels.com/photos/8418938/pexels-photo-8418938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "wsava.org",
+      "avsab.org",
+      "journals.plos.org",
+      "doi.org",
+      "akc.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "FDA Names 16 Dog Food Brands, and Grain-Free Owners Are Rattled",
+    "slug": "fda-grain-free-dcm-16-brands",
+    "meta_description": "June 2019: the FDA named 16 brands in its dog food and DCM heart disease probe. What the numbers show and what to do about your dog's bowl.",
+    "date": "September 09, 2019",
+    "date_iso": "2019-09-09",
+    "author": "Jamie Park",
+    "image": "https://images.pexels.com/photos/35764053/pexels-photo-35764053.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "journals.plos.org",
+      "wsava.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
