@@ -1250,5 +1250,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Mochapoo vs Labradoodle: Let Your Worst Tuesday Pick the Dog",
+    "slug": "mochapoo-vs-labradoodle-which-fits",
+    "meta_description": "Mochapoo vs Labradoodle comes down to exercise, grooming and space. Here's how to match the dog to the week you actually live.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Tom Hensley",
+    "image": "https://images.pexels.com/photos/8434594/pexels-photo-8434594.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "pubmed.ncbi.nlm.nih.gov",
+      "doi.org",
+      "journals.plos.org"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
