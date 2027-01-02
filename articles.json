@@ -1269,5 +1269,29 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $15 Scale Beats the Smart Collar in Our Top 7",
+    "slug": "top-7-pet-products-january-2027",
+    "meta_description": "Seven pet products worth knowing in January 2027, ranked, with who each one suits and where the catch is.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Maya Torres",
+    "image": "https://images.pexels.com/photos/10135450/pexels-photo-10135450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "petobesityprevention.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "vohc.org",
+      "centerforpetsafety.org",
+      "tryfi.com",
+      "lickimat.com",
+      "fda.gov",
+      "kongcompany.com"
+    ],
+    "posted_iso": "2027-01-02",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
